@@ -1,0 +1,1845 @@
+{
+  "metadata": {
+    "company": "Space Exploration Technologies Corp. (SpaceX)",
+    "ticker": "NASDAQ: SPCX",
+    "valuation_date": "2026-12-28",
+    "market_close_anchor_date": "2026-12-24",
+    "currency": "USD",
+    "units": "Billions ($B) unless otherwise specified; per-share in USD"
+  },
+  "market_snapshot": {
+    "current_price": 155.15,
+    "shares_basic_b": 13.581063709,
+    "shares_near_term_fd_b": 13.923164,
+    "shares_pool_cap_memo_b": 14.248064,
+    "shares_extreme_fd_b": 15.225234,
+    "shares_pool_extreme_memo_b": 15.550134,
+    "market_cap_b": 2107.1,
+    "cash_and_st_sec_b": 89.855,
+    "debt_and_leases_b": 38.844,
+    "net_cash_b": 51.011,
+    "q4_2026_fcf_adj_b": -28.028,
+    "ye2026_net_cash_b": 22.983,
+    "enterprise_value_b": 2056.09,
+    "ev_ttm_sales": 64.17,
+    "ev_ttm_adj_ebitda": 137.58,
+    "ev_fy2026e_sales": 41.96,
+    "ev_fy2027e_base_sales": 14.04,
+    "ev_fy2027e_consensus_sales_165b": 12.45,
+    "ev_fy2027e_consensus_sales_183b": 11.22
+  },
+  "macro_and_credit_inputs": {
+    "fed_funds_range": "4.00%-4.25% (Dec 9, 2026 2nd hike)",
+    "ust_10y_yield": 0.0502,
+    "brent_crude_usd": 90.0,
+    "erp_damodaran_2026_anchor": 0.045,
+    "secondary_bond_ytm_range": "7.0%-8.0% (Nov 2026)",
+    "cds_5y_bps": "287-300 bps (~5x IG avg)",
+    "apollo_gpu_lease_rate": 0.0828,
+    "tax_rate": 0.21
+  },
+  "commitments_and_dilution": {
+    "apollo_gpu_lease_equipment_max_b": 51.3,
+    "apollo_gpu_lease_prepayment_15pct_b": 7.7,
+    "apollo_gpu_lease_financed_principal_b": 43.6,
+    "apollo_lease_rate_pct": 8.28,
+    "apollo_lease_term_years": 5,
+    "echostar_cash_debt_payoff_max_b": 8.5,
+    "echostar_interest_support_2027_b": 0.8,
+    "echostar_pending_shares_b": 0.2618,
+    "grain_800mhz_est_cash_b": 8.0,
+    "cursor_s8_shares_b": 0.0711,
+    "trump_accounts_initial_company_shares_b": 0.0092,
+    "eip_espp_reserved_pool_b": 0.3249,
+    "musk_performance_shares_b": 1.30207,
+    "non_cancelable_commitments_q3_2026_b": 37.8
+  },
+  "historical_financials_b": {
+    "FY2023A": {
+      "rev": 10.387,
+      "space": 3.557,
+      "conn": 3.869,
+      "si": 2.961,
+      "adj_ebitda": 3.821,
+      "ebit": -3.505,
+      "capex": 4.415,
+      "fcf": 0.105
+    },
+    "FY2024A": {
+      "rev": 14.015,
+      "space": 3.796,
+      "conn": 7.599,
+      "si": 2.62,
+      "adj_ebitda": 5.35,
+      "ebit": 0.466,
+      "capex": 11.163,
+      "fcf": -5.387
+    },
+    "FY2025A": {
+      "rev": 18.674,
+      "space": 4.086,
+      "conn": 11.387,
+      "si": 3.201,
+      "adj_ebitda": 6.584,
+      "ebit": -2.589,
+      "capex": 20.737,
+      "fcf": -13.952
+    },
+    "TTM_Q3_2026": {
+      "rev": 32.043,
+      "space": 4.157,
+      "conn": 16.024,
+      "si": 11.862,
+      "adj_ebitda": 14.945,
+      "ebit": -0.668,
+      "capex": 54.96,
+      "fcf": -39.198
+    },
+    "Q3_2026A": {
+      "rev": 14.575,
+      "space": 1.767,
+      "conn": 5.248,
+      "si": 7.56,
+      "adj_ebitda": 8.809,
+      "ebit": 2.791,
+      "capex": 19.593,
+      "fcf": -9.962
+    },
+    "FY2026E_base": {
+      "rev": 49.0,
+      "space": 5.1,
+      "conn_comm": 15.7,
+      "starshield": 3.2,
+      "si_compute": 20.7,
+      "si_sw": 2.4,
+      "si_x": 1.9,
+      "capex": 85.5,
+      "fcf": -63.0
+    }
+  },
+  "wacc_scenarios": {
+    "bear": {
+      "rf": 0.055,
+      "erp": 0.0525,
+      "beta_unlevered": 1.4,
+      "d_to_e": 0.13636,
+      "beta_levered": 1.55082,
+      "ke": 0.13642,
+      "pre_tax_kd": 0.09,
+      "kd_after_tax": 0.0711,
+      "debt_weight": 0.12,
+      "equity_weight": 0.88,
+      "wacc": 0.12858
+    },
+    "base": {
+      "rf": 0.0502,
+      "erp": 0.045,
+      "beta_unlevered": 1.3,
+      "d_to_e": 0.08696,
+      "beta_levered": 1.3893,
+      "ke": 0.11272,
+      "pre_tax_kd": 0.076,
+      "kd_after_tax": 0.06004,
+      "debt_weight": 0.08,
+      "equity_weight": 0.92,
+      "wacc": 0.1085
+    },
+    "bull": {
+      "rf": 0.04,
+      "erp": 0.0425,
+      "beta_unlevered": 1.22,
+      "d_to_e": 0.06383,
+      "beta_levered": 1.28152,
+      "ke": 0.09446,
+      "pre_tax_kd": 0.065,
+      "kd_after_tax": 0.05135,
+      "debt_weight": 0.06,
+      "equity_weight": 0.94,
+      "wacc": 0.09188
+    }
+  },
+  "sotp": {
+    "bear": {
+      "parts": {
+        "launch_services": {
+          "rev_2027e_b": 5.5,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 5.0,
+          "ev_b": 27.5
+        },
+        "starlink_connectivity": {
+          "rev_2027e_b": 21.0,
+          "ebitda_margin": 0.56,
+          "ebitda_2027e_b": 11.760000000000002,
+          "multiple_type": "EV/EBITDA (FY27E)",
+          "multiple": 22.0,
+          "ev_b": 258.72
+        },
+        "starshield_gov_defense": {
+          "rev_2027e_b": 4.8,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 10.0,
+          "ev_b": 48.0
+        },
+        "si_ai_compute_infra": {
+          "rev_2027e_b": 65.0,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 3.5,
+          "ev_b": 227.5
+        },
+        "si_cursor_grok_sw": {
+          "rev_2027e_b": 6.5,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 6.5,
+          "ev_b": 42.25
+        },
+        "si_x_platform": {
+          "rev_2027e_b": 1.8,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 2.0,
+          "ev_b": 3.6
+        },
+        "optionality_starmind_ai1": {
+          "prob": 0.0,
+          "npv_if_success_b": 0.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.0,
+          "ev_b": 0.0
+        },
+        "optionality_deepspace_cislunar": {
+          "prob": 0.0,
+          "npv_if_success_b": 0.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.0,
+          "ev_b": 0.0
+        }
+      },
+      "total_rev_2027e_b": 104.6,
+      "core_ev_b": 607.57,
+      "optionality_ev_b": 0.0,
+      "enterprise_value_b": 607.57,
+      "net_cash_b": 51.011,
+      "equity_value_pre_gov_b": 658.581,
+      "per_share_pre_gov": 48.49259337201744,
+      "upside_pre_gov_pct": -68.74470295068164,
+      "gov_discount_rate": 0.25,
+      "gov_discount_amount_b": 164.64525,
+      "equity_value_post_gov_b": 493.93575,
+      "per_share_post_gov": 36.36944502901308,
+      "upside_post_gov_pct": -76.55852721301123,
+      "shares_b": 13.581063709,
+      "implied_ev_sales_2027e": 5.8085086042065015,
+      "per_share_near_term_fd_post_gov": 35.47582721308646,
+      "per_share_extreme_fd_post_gov": 32.44191579850907
+    },
+    "base": {
+      "parts": {
+        "launch_services": {
+          "rev_2027e_b": 6.5,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 9.0,
+          "ev_b": 58.5
+        },
+        "starlink_connectivity": {
+          "rev_2027e_b": 24.5,
+          "ebitda_margin": 0.63,
+          "ebitda_2027e_b": 15.435,
+          "multiple_type": "EV/EBITDA (FY27E)",
+          "multiple": 38.0,
+          "ev_b": 586.53
+        },
+        "starshield_gov_defense": {
+          "rev_2027e_b": 5.8,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 20.0,
+          "ev_b": 116.0
+        },
+        "si_ai_compute_infra": {
+          "rev_2027e_b": 98.0,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 7.0,
+          "ev_b": 686.0
+        },
+        "si_cursor_grok_sw": {
+          "rev_2027e_b": 9.5,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 18.0,
+          "ev_b": 171.0
+        },
+        "si_x_platform": {
+          "rev_2027e_b": 2.1,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 3.5,
+          "ev_b": 7.3500000000000005
+        },
+        "optionality_starmind_ai1": {
+          "prob": 0.12,
+          "npv_if_success_b": 500.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.12,
+          "ev_b": 60.0
+        },
+        "optionality_deepspace_cislunar": {
+          "prob": 0.15,
+          "npv_if_success_b": 100.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.15,
+          "ev_b": 15.0
+        }
+      },
+      "total_rev_2027e_b": 146.4,
+      "core_ev_b": 1625.3799999999999,
+      "optionality_ev_b": 75.0,
+      "enterprise_value_b": 1700.3799999999999,
+      "net_cash_b": 51.011,
+      "equity_value_pre_gov_b": 1751.3909999999998,
+      "per_share_pre_gov": 128.95830823909435,
+      "upside_pre_gov_pct": -16.88152868894982,
+      "gov_discount_rate": 0.15,
+      "gov_discount_amount_b": 262.70865,
+      "equity_value_post_gov_b": 1488.6823499999998,
+      "per_share_post_gov": 109.61456200323018,
+      "upside_post_gov_pct": -29.349299385607363,
+      "shares_b": 13.581063709,
+      "implied_ev_sales_2027e": 11.614617486338796,
+      "per_share_near_term_fd_post_gov": 106.92127027406195,
+      "per_share_extreme_fd_post_gov": 97.77730696639514
+    },
+    "bull": {
+      "parts": {
+        "launch_services": {
+          "rev_2027e_b": 8.0,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 15.0,
+          "ev_b": 120.0
+        },
+        "starlink_connectivity": {
+          "rev_2027e_b": 29.0,
+          "ebitda_margin": 0.66,
+          "ebitda_2027e_b": 19.14,
+          "multiple_type": "EV/EBITDA (FY27E)",
+          "multiple": 48.0,
+          "ev_b": 918.72
+        },
+        "starshield_gov_defense": {
+          "rev_2027e_b": 7.2,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 28.0,
+          "ev_b": 201.6
+        },
+        "si_ai_compute_infra": {
+          "rev_2027e_b": 145.0,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 9.5,
+          "ev_b": 1377.5
+        },
+        "si_cursor_grok_sw": {
+          "rev_2027e_b": 14.0,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 25.0,
+          "ev_b": 350.0
+        },
+        "si_x_platform": {
+          "rev_2027e_b": 2.4,
+          "multiple_type": "EV/Sales (FY27E)",
+          "multiple": 5.5,
+          "ev_b": 13.2
+        },
+        "optionality_starmind_ai1": {
+          "prob": 0.25,
+          "npv_if_success_b": 1000.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.25,
+          "ev_b": 250.0
+        },
+        "optionality_deepspace_cislunar": {
+          "prob": 0.3,
+          "npv_if_success_b": 200.0,
+          "multiple_type": "Prob-Weighted Real Option",
+          "multiple": 0.3,
+          "ev_b": 60.0
+        }
+      },
+      "total_rev_2027e_b": 205.6,
+      "core_ev_b": 2981.02,
+      "optionality_ev_b": 310.0,
+      "enterprise_value_b": 3291.02,
+      "net_cash_b": 51.011,
+      "equity_value_pre_gov_b": 3342.031,
+      "per_share_pre_gov": 246.08020929798585,
+      "upside_pre_gov_pct": 58.607933804696,
+      "gov_discount_rate": 0.1,
+      "gov_discount_amount_b": 334.2031,
+      "equity_value_post_gov_b": 3007.8278999999998,
+      "per_share_post_gov": 221.47218836818723,
+      "upside_post_gov_pct": 42.74714042422638,
+      "shares_b": 13.581063709,
+      "implied_ev_sales_2027e": 16.006906614785994,
+      "per_share_near_term_fd_post_gov": 216.03049155097742,
+      "per_share_extreme_fd_post_gov": 197.55545021433733
+    }
+  },
+  "peer_anchored_disciplined_sotp": {
+    "parts": {
+      "launch_services": {
+        "rev_2027e_b": 6.5,
+        "multiple_type": "EV/Sales (FY27E)",
+        "multiple": 6.0,
+        "ev_b": 39.0
+      },
+      "starlink_connectivity": {
+        "rev_2027e_b": 24.5,
+        "ebitda_margin": 0.63,
+        "ebitda_2027e_b": 15.435,
+        "multiple_type": "EV/EBITDA (FY27E)",
+        "multiple": 25.0,
+        "ev_b": 385.875
+      },
+      "starshield_gov_defense": {
+        "rev_2027e_b": 5.8,
+        "multiple_type": "EV/Sales (FY27E)",
+        "multiple": 14.0,
+        "ev_b": 81.2
+      },
+      "si_ai_compute_infra": {
+        "rev_2027e_b": 98.0,
+        "multiple_type": "EV/Sales (FY27E)",
+        "multiple": 5.5,
+        "ev_b": 539.0
+      },
+      "si_cursor_grok_sw": {
+        "rev_2027e_b": 9.5,
+        "multiple_type": "EV/Sales (FY27E)",
+        "multiple": 9.5,
+        "ev_b": 90.25
+      },
+      "si_x_platform": {
+        "rev_2027e_b": 2.1,
+        "multiple_type": "EV/Sales (FY27E)",
+        "multiple": 3.0,
+        "ev_b": 6.300000000000001
+      },
+      "optionality_starmind_ai1": {
+        "prob": 0.0,
+        "npv_if_success_b": 0.0,
+        "multiple_type": "Prob-Weighted Real Option",
+        "multiple": 0.0,
+        "ev_b": 0.0
+      },
+      "optionality_deepspace_cislunar": {
+        "prob": 0.0,
+        "npv_if_success_b": 0.0,
+        "multiple_type": "Prob-Weighted Real Option",
+        "multiple": 0.0,
+        "ev_b": 0.0
+      }
+    },
+    "total_rev_2027e_b": 146.4,
+    "core_ev_b": 1141.625,
+    "optionality_ev_b": 0.0,
+    "enterprise_value_b": 1141.625,
+    "net_cash_b": 22.983,
+    "equity_value_pre_gov_b": 1164.608,
+    "per_share_pre_gov": 85.75234053487496,
+    "upside_pre_gov_pct": -44.72939701264907,
+    "gov_discount_rate": 0.15,
+    "gov_discount_amount_b": 174.69119999999998,
+    "equity_value_post_gov_b": 989.9168,
+    "per_share_post_gov": 72.88948945464371,
+    "upside_post_gov_pct": -53.019987460751715,
+    "shares_b": 13.581063709,
+    "implied_ev_sales_2027e": 7.797984972677595,
+    "per_share_near_term_fd_post_gov": 71.09855351051522,
+    "per_share_extreme_fd_post_gov": 65.0181677943529
+  },
+  "dcf": {
+    "bear": {
+      "scenario": "Bear Case",
+      "wacc_details": {
+        "rf": 0.055,
+        "erp": 0.0525,
+        "beta_unlevered": 1.4,
+        "d_to_e": 0.13636,
+        "beta_levered": 1.55082,
+        "ke": 0.13642,
+        "pre_tax_kd": 0.09,
+        "kd_after_tax": 0.0711,
+        "debt_weight": 0.12,
+        "equity_weight": 0.88,
+        "wacc": 0.12858
+      },
+      "wacc_used": 0.1285798,
+      "terminal_growth": 0.02,
+      "exit_ev_ebitda_multiple": 8.0,
+      "gov_discount_rate": 0.25,
+      "optionality_ev_b": 0.0,
+      "net_cash_b": 22.983,
+      "shares_b": 13.581063709,
+      "pv_fcff_sum_b": 23.68723779216812,
+      "terminal_value_gordon_b": 286.08065404430675,
+      "pv_tv_gordon_b": 85.34257895698852,
+      "tv_pct_of_core_ev_gordon": 78.27453214319803,
+      "implied_exit_mult_from_gordon": 3.9520998804247554,
+      "core_ev_gordon_b": 109.02981674915664,
+      "total_ev_gordon_b": 109.02981674915664,
+      "equity_pre_gov_gordon_b": 132.01281674915663,
+      "per_share_pre_gov_gordon": 9.720359139591798,
+      "upside_pre_gov_gordon_pct": -93.73486359033723,
+      "equity_post_gov_gordon_b": 99.00961256186747,
+      "per_share_post_gov_gordon": 7.290269354693848,
+      "upside_post_gov_gordon_pct": -95.30114769275292,
+      "terminal_value_exit_b": 579.096,
+      "pv_tv_exit_b": 172.75389092204068,
+      "implied_tgr_from_exit": 0.0721951820793031,
+      "total_ev_exit_b": 196.4411287142088,
+      "equity_pre_gov_exit_b": 219.4241287142088,
+      "per_share_pre_gov_exit": 16.156623178845642,
+      "equity_post_gov_exit_b": 164.5680965356566,
+      "per_share_post_gov_exit": 12.117467384134233,
+      "upside_post_gov_exit_pct": -92.18983732894989,
+      "per_share_near_term_fd_post_gov_gordon": 7.111143317080097,
+      "per_share_extreme_fd_post_gov_gordon": 6.502994597931231,
+      "schedule": [
+        {
+          "year": 2027,
+          "launch_rev_b": 5.5,
+          "starlink_rev_b": 21.0,
+          "starshield_rev_b": 4.8,
+          "si_compute_rev_b": 65.0,
+          "si_sw_rev_b": 6.5,
+          "x_rev_b": 1.8,
+          "total_rev_b": 104.6,
+          "ebit_b": 13.56,
+          "ebit_margin_pct": 12.97,
+          "da_b": 25.46,
+          "ebitda_b": 39.03,
+          "ebitda_margin_pct": 37.31,
+          "nopat_b": 10.72,
+          "capex_b": 86.0,
+          "delta_nwc_b": 1.11,
+          "fcff_b": -50.93,
+          "fcf_margin_pct": -48.69,
+          "pv_fcff_b": -47.94
+        },
+        {
+          "year": 2028,
+          "launch_rev_b": 6.2,
+          "starlink_rev_b": 26.0,
+          "starshield_rev_b": 5.8,
+          "si_compute_rev_b": 82.0,
+          "si_sw_rev_b": 8.5,
+          "x_rev_b": 1.8,
+          "total_rev_b": 130.3,
+          "ebit_b": 20.15,
+          "ebit_margin_pct": 15.47,
+          "da_b": 30.59,
+          "ebitda_b": 50.74,
+          "ebitda_margin_pct": 38.94,
+          "nopat_b": 15.92,
+          "capex_b": 62.5,
+          "delta_nwc_b": 0.51,
+          "fcff_b": -16.5,
+          "fcf_margin_pct": -12.67,
+          "pv_fcff_b": -13.77
+        },
+        {
+          "year": 2029,
+          "launch_rev_b": 7.0,
+          "starlink_rev_b": 31.0,
+          "starshield_rev_b": 6.8,
+          "si_compute_rev_b": 92.0,
+          "si_sw_rev_b": 10.5,
+          "x_rev_b": 1.8,
+          "total_rev_b": 149.1,
+          "ebit_b": 25.93,
+          "ebit_margin_pct": 17.39,
+          "da_b": 32.37,
+          "ebitda_b": 58.3,
+          "ebitda_margin_pct": 39.1,
+          "nopat_b": 20.48,
+          "capex_b": 47.5,
+          "delta_nwc_b": 0.38,
+          "fcff_b": 4.97,
+          "fcf_margin_pct": 3.34,
+          "pv_fcff_b": 3.68
+        },
+        {
+          "year": 2030,
+          "launch_rev_b": 7.8,
+          "starlink_rev_b": 35.5,
+          "starshield_rev_b": 7.8,
+          "si_compute_rev_b": 98.0,
+          "si_sw_rev_b": 12.0,
+          "x_rev_b": 1.9,
+          "total_rev_b": 163.0,
+          "ebit_b": 30.05,
+          "ebit_margin_pct": 18.43,
+          "da_b": 32.56,
+          "ebitda_b": 62.61,
+          "ebitda_margin_pct": 38.41,
+          "nopat_b": 23.74,
+          "capex_b": 40.0,
+          "delta_nwc_b": 0.28,
+          "fcff_b": 16.02,
+          "fcf_margin_pct": 9.83,
+          "pv_fcff_b": 10.49
+        },
+        {
+          "year": 2031,
+          "launch_rev_b": 8.5,
+          "starlink_rev_b": 40.0,
+          "starshield_rev_b": 8.7,
+          "si_compute_rev_b": 101.0,
+          "si_sw_rev_b": 13.2,
+          "x_rev_b": 1.9,
+          "total_rev_b": 173.3,
+          "ebit_b": 33.68,
+          "ebit_margin_pct": 19.44,
+          "da_b": 32.71,
+          "ebitda_b": 66.39,
+          "ebitda_margin_pct": 38.31,
+          "nopat_b": 26.61,
+          "capex_b": 36.5,
+          "delta_nwc_b": 0.21,
+          "fcff_b": 22.61,
+          "fcf_margin_pct": 13.05,
+          "pv_fcff_b": 13.12
+        },
+        {
+          "year": 2032,
+          "launch_rev_b": 9.1,
+          "starlink_rev_b": 44.0,
+          "starshield_rev_b": 9.5,
+          "si_compute_rev_b": 103.0,
+          "si_sw_rev_b": 14.2,
+          "x_rev_b": 1.9,
+          "total_rev_b": 181.7,
+          "ebit_b": 36.07,
+          "ebit_margin_pct": 19.85,
+          "da_b": 32.4,
+          "ebitda_b": 68.47,
+          "ebitda_margin_pct": 37.68,
+          "nopat_b": 28.5,
+          "capex_b": 35.0,
+          "delta_nwc_b": 0.17,
+          "fcff_b": 25.73,
+          "fcf_margin_pct": 14.16,
+          "pv_fcff_b": 13.23
+        },
+        {
+          "year": 2033,
+          "launch_rev_b": 9.6,
+          "starlink_rev_b": 47.5,
+          "starshield_rev_b": 10.2,
+          "si_compute_rev_b": 105.0,
+          "si_sw_rev_b": 15.0,
+          "x_rev_b": 1.9,
+          "total_rev_b": 189.2,
+          "ebit_b": 37.66,
+          "ebit_margin_pct": 19.91,
+          "da_b": 32.39,
+          "ebitda_b": 70.05,
+          "ebitda_margin_pct": 37.03,
+          "nopat_b": 29.75,
+          "capex_b": 34.0,
+          "delta_nwc_b": 0.15,
+          "fcff_b": 27.99,
+          "fcf_margin_pct": 14.8,
+          "pv_fcff_b": 12.75
+        },
+        {
+          "year": 2034,
+          "launch_rev_b": 10.0,
+          "starlink_rev_b": 50.5,
+          "starshield_rev_b": 10.8,
+          "si_compute_rev_b": 106.0,
+          "si_sw_rev_b": 15.6,
+          "x_rev_b": 2.0,
+          "total_rev_b": 194.9,
+          "ebit_b": 39.21,
+          "ebit_margin_pct": 20.12,
+          "da_b": 32.55,
+          "ebitda_b": 71.77,
+          "ebitda_margin_pct": 36.82,
+          "nopat_b": 30.98,
+          "capex_b": 33.5,
+          "delta_nwc_b": 0.11,
+          "fcff_b": 29.92,
+          "fcf_margin_pct": 15.35,
+          "pv_fcff_b": 12.08
+        },
+        {
+          "year": 2035,
+          "launch_rev_b": 10.4,
+          "starlink_rev_b": 53.0,
+          "starshield_rev_b": 11.3,
+          "si_compute_rev_b": 107.0,
+          "si_sw_rev_b": 16.1,
+          "x_rev_b": 2.0,
+          "total_rev_b": 199.8,
+          "ebit_b": 38.81,
+          "ebit_margin_pct": 19.43,
+          "da_b": 32.02,
+          "ebitda_b": 70.83,
+          "ebitda_margin_pct": 35.45,
+          "nopat_b": 30.66,
+          "capex_b": 33.5,
+          "delta_nwc_b": 0.1,
+          "fcff_b": 29.09,
+          "fcf_margin_pct": 14.56,
+          "pv_fcff_b": 10.4
+        },
+        {
+          "year": 2036,
+          "launch_rev_b": 10.7,
+          "starlink_rev_b": 55.0,
+          "starshield_rev_b": 11.7,
+          "si_compute_rev_b": 108.0,
+          "si_sw_rev_b": 16.5,
+          "x_rev_b": 2.0,
+          "total_rev_b": 203.9,
+          "ebit_b": 39.77,
+          "ebit_margin_pct": 19.5,
+          "da_b": 32.62,
+          "ebitda_b": 72.39,
+          "ebitda_margin_pct": 35.5,
+          "nopat_b": 31.42,
+          "capex_b": 33.5,
+          "delta_nwc_b": 0.08,
+          "fcff_b": 30.45,
+          "fcf_margin_pct": 14.94,
+          "pv_fcff_b": 9.65
+        }
+      ]
+    },
+    "base": {
+      "scenario": "Base Case",
+      "wacc_details": {
+        "rf": 0.0502,
+        "erp": 0.045,
+        "beta_unlevered": 1.3,
+        "d_to_e": 0.08696,
+        "beta_levered": 1.3893,
+        "ke": 0.11272,
+        "pre_tax_kd": 0.076,
+        "kd_after_tax": 0.06004,
+        "debt_weight": 0.08,
+        "equity_weight": 0.92,
+        "wacc": 0.1085
+      },
+      "wacc_used": 0.1085044,
+      "terminal_growth": 0.03,
+      "exit_ev_ebitda_multiple": 11.5,
+      "gov_discount_rate": 0.15,
+      "optionality_ev_b": 75.0,
+      "net_cash_b": 22.983,
+      "shares_b": 13.581063709,
+      "pv_fcff_sum_b": 259.7752230564561,
+      "terminal_value_gordon_b": 1499.6619412415102,
+      "pv_tv_gordon_b": 535.3270107644767,
+      "tv_pct_of_core_ev_gordon": 67.32807279284279,
+      "implied_exit_mult_from_gordon": 6.924094545545465,
+      "core_ev_gordon_b": 795.1022338209327,
+      "total_ev_gordon_b": 870.1022338209327,
+      "equity_pre_gov_gordon_b": 893.0852338209327,
+      "per_share_pre_gov_gordon": 65.75959386959478,
+      "upside_pre_gov_gordon_pct": -57.61547285233981,
+      "equity_post_gov_gordon_b": 759.1224487477928,
+      "per_share_post_gov_gordon": 55.89565478915557,
+      "upside_post_gov_gordon_pct": -63.97315192448884,
+      "terminal_value_exit_b": 2490.739,
+      "pv_tv_exit_b": 889.1069559054532,
+      "implied_tgr_from_exit": 0.05986668494748619,
+      "total_ev_exit_b": 1223.8821789619094,
+      "equity_pre_gov_exit_b": 1246.8651789619094,
+      "per_share_pre_gov_exit": 91.80909578795566,
+      "equity_post_gov_exit_b": 1059.8354021176228,
+      "per_share_post_gov_exit": 78.0377314197623,
+      "upside_post_gov_exit_pct": -49.701752227030426,
+      "per_share_near_term_fd_post_gov_gordon": 54.52226696559579,
+      "per_share_extreme_fd_post_gov_gordon": 49.859493999035124,
+      "schedule": [
+        {
+          "year": 2027,
+          "launch_rev_b": 6.5,
+          "starlink_rev_b": 24.5,
+          "starshield_rev_b": 5.8,
+          "si_compute_rev_b": 98.0,
+          "si_sw_rev_b": 9.5,
+          "x_rev_b": 2.1,
+          "total_rev_b": 146.4,
+          "ebit_b": 34.75,
+          "ebit_margin_pct": 23.74,
+          "da_b": 34.73,
+          "ebitda_b": 69.48,
+          "ebitda_margin_pct": 47.46,
+          "nopat_b": 27.46,
+          "capex_b": 124.0,
+          "delta_nwc_b": -2.92,
+          "fcff_b": -58.89,
+          "fcf_margin_pct": -40.23,
+          "pv_fcff_b": -55.94
+        },
+        {
+          "year": 2028,
+          "launch_rev_b": 8.2,
+          "starlink_rev_b": 34.5,
+          "starshield_rev_b": 8.2,
+          "si_compute_rev_b": 145.0,
+          "si_sw_rev_b": 14.5,
+          "x_rev_b": 2.3,
+          "total_rev_b": 212.7,
+          "ebit_b": 55.48,
+          "ebit_margin_pct": 26.08,
+          "da_b": 48.27,
+          "ebitda_b": 103.75,
+          "ebitda_margin_pct": 48.78,
+          "nopat_b": 43.83,
+          "capex_b": 113.5,
+          "delta_nwc_b": -1.33,
+          "fcff_b": -20.08,
+          "fcf_margin_pct": -9.44,
+          "pv_fcff_b": -17.2
+        },
+        {
+          "year": 2029,
+          "launch_rev_b": 10.0,
+          "starlink_rev_b": 45.0,
+          "starshield_rev_b": 11.0,
+          "si_compute_rev_b": 178.0,
+          "si_sw_rev_b": 20.0,
+          "x_rev_b": 2.5,
+          "total_rev_b": 266.5,
+          "ebit_b": 76.05,
+          "ebit_margin_pct": 28.54,
+          "da_b": 55.62,
+          "ebitda_b": 131.66,
+          "ebitda_margin_pct": 49.41,
+          "nopat_b": 60.08,
+          "capex_b": 91.0,
+          "delta_nwc_b": -0.54,
+          "fcff_b": 25.23,
+          "fcf_margin_pct": 9.47,
+          "pv_fcff_b": 19.5
+        },
+        {
+          "year": 2030,
+          "launch_rev_b": 11.8,
+          "starlink_rev_b": 56.0,
+          "starshield_rev_b": 14.0,
+          "si_compute_rev_b": 198.0,
+          "si_sw_rev_b": 26.0,
+          "x_rev_b": 2.7,
+          "total_rev_b": 308.5,
+          "ebit_b": 92.81,
+          "ebit_margin_pct": 30.09,
+          "da_b": 58.7,
+          "ebitda_b": 151.52,
+          "ebitda_margin_pct": 49.11,
+          "nopat_b": 73.32,
+          "capex_b": 78.5,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 53.53,
+          "fcf_margin_pct": 17.35,
+          "pv_fcff_b": 37.33
+        },
+        {
+          "year": 2031,
+          "launch_rev_b": 13.4,
+          "starlink_rev_b": 67.5,
+          "starshield_rev_b": 17.0,
+          "si_compute_rev_b": 212.0,
+          "si_sw_rev_b": 32.0,
+          "x_rev_b": 2.9,
+          "total_rev_b": 344.8,
+          "ebit_b": 105.68,
+          "ebit_margin_pct": 30.65,
+          "da_b": 61.71,
+          "ebitda_b": 167.39,
+          "ebitda_margin_pct": 48.55,
+          "nopat_b": 83.49,
+          "capex_b": 72.5,
+          "delta_nwc_b": 0.36,
+          "fcff_b": 72.33,
+          "fcf_margin_pct": 20.98,
+          "pv_fcff_b": 45.5
+        },
+        {
+          "year": 2032,
+          "launch_rev_b": 14.8,
+          "starlink_rev_b": 78.5,
+          "starshield_rev_b": 19.8,
+          "si_compute_rev_b": 224.0,
+          "si_sw_rev_b": 37.5,
+          "x_rev_b": 3.0,
+          "total_rev_b": 377.6,
+          "ebit_b": 115.53,
+          "ebit_margin_pct": 30.6,
+          "da_b": 63.53,
+          "ebitda_b": 179.06,
+          "ebitda_margin_pct": 47.42,
+          "nopat_b": 91.27,
+          "capex_b": 70.5,
+          "delta_nwc_b": 0.33,
+          "fcff_b": 83.97,
+          "fcf_margin_pct": 22.24,
+          "pv_fcff_b": 47.65
+        },
+        {
+          "year": 2033,
+          "launch_rev_b": 16.0,
+          "starlink_rev_b": 88.5,
+          "starshield_rev_b": 22.4,
+          "si_compute_rev_b": 234.0,
+          "si_sw_rev_b": 42.5,
+          "x_rev_b": 3.1,
+          "total_rev_b": 406.5,
+          "ebit_b": 125.19,
+          "ebit_margin_pct": 30.8,
+          "da_b": 65.24,
+          "ebitda_b": 190.43,
+          "ebitda_margin_pct": 46.85,
+          "nopat_b": 98.9,
+          "capex_b": 69.5,
+          "delta_nwc_b": 0.29,
+          "fcff_b": 94.35,
+          "fcf_margin_pct": 23.21,
+          "pv_fcff_b": 48.3
+        },
+        {
+          "year": 2034,
+          "launch_rev_b": 17.0,
+          "starlink_rev_b": 97.0,
+          "starshield_rev_b": 24.7,
+          "si_compute_rev_b": 243.0,
+          "si_sw_rev_b": 47.0,
+          "x_rev_b": 3.2,
+          "total_rev_b": 431.9,
+          "ebit_b": 131.87,
+          "ebit_margin_pct": 30.53,
+          "da_b": 67.86,
+          "ebitda_b": 199.73,
+          "ebitda_margin_pct": 46.25,
+          "nopat_b": 104.18,
+          "capex_b": 70.0,
+          "delta_nwc_b": 0.25,
+          "fcff_b": 101.79,
+          "fcf_margin_pct": 23.57,
+          "pv_fcff_b": 47.01
+        },
+        {
+          "year": 2035,
+          "launch_rev_b": 17.9,
+          "starlink_rev_b": 104.5,
+          "starshield_rev_b": 26.8,
+          "si_compute_rev_b": 251.0,
+          "si_sw_rev_b": 51.0,
+          "x_rev_b": 3.3,
+          "total_rev_b": 454.5,
+          "ebit_b": 139.01,
+          "ebit_margin_pct": 30.58,
+          "da_b": 68.13,
+          "ebitda_b": 207.14,
+          "ebitda_margin_pct": 45.58,
+          "nopat_b": 109.82,
+          "capex_b": 70.5,
+          "delta_nwc_b": 0.23,
+          "fcff_b": 107.22,
+          "fcf_margin_pct": 23.59,
+          "pv_fcff_b": 44.67
+        },
+        {
+          "year": 2036,
+          "launch_rev_b": 18.7,
+          "starlink_rev_b": 111.0,
+          "starshield_rev_b": 28.6,
+          "si_compute_rev_b": 258.0,
+          "si_sw_rev_b": 54.5,
+          "x_rev_b": 3.4,
+          "total_rev_b": 474.2,
+          "ebit_b": 145.66,
+          "ebit_margin_pct": 30.72,
+          "da_b": 70.93,
+          "ebitda_b": 216.59,
+          "ebitda_margin_pct": 45.67,
+          "nopat_b": 115.07,
+          "capex_b": 71.5,
+          "delta_nwc_b": 0.2,
+          "fcff_b": 114.3,
+          "fcf_margin_pct": 24.1,
+          "pv_fcff_b": 42.96
+        }
+      ]
+    },
+    "bull": {
+      "scenario": "Bull Case",
+      "wacc_details": {
+        "rf": 0.04,
+        "erp": 0.0425,
+        "beta_unlevered": 1.22,
+        "d_to_e": 0.06383,
+        "beta_levered": 1.28152,
+        "ke": 0.09446,
+        "pre_tax_kd": 0.065,
+        "kd_after_tax": 0.05135,
+        "debt_weight": 0.06,
+        "equity_weight": 0.94,
+        "wacc": 0.09188
+      },
+      "wacc_used": 0.09187769,
+      "terminal_growth": 0.035,
+      "exit_ev_ebitda_multiple": 14.0,
+      "gov_discount_rate": 0.1,
+      "optionality_ev_b": 310.0,
+      "net_cash_b": 22.983,
+      "shares_b": 13.581063709,
+      "pv_fcff_sum_b": 690.1733926581132,
+      "terminal_value_gordon_b": 4515.373606945007,
+      "pv_tv_gordon_b": 1874.7949169871993,
+      "tv_pct_of_core_ev_gordon": 73.09232281495316,
+      "implied_exit_mult_from_gordon": 10.550554604696552,
+      "core_ev_gordon_b": 2564.9683096453127,
+      "total_ev_gordon_b": 2874.9683096453127,
+      "equity_pre_gov_gordon_b": 2897.951309645313,
+      "per_share_pre_gov_gordon": 213.38176241120766,
+      "upside_pre_gov_gordon_pct": 37.53255714547705,
+      "equity_post_gov_gordon_b": 2608.1561786807815,
+      "per_share_post_gov_gordon": 192.04358617008688,
+      "upside_post_gov_gordon_pct": 23.779301430929344,
+      "terminal_value_exit_b": 5991.650000000001,
+      "pv_tv_exit_b": 2487.748731818984,
+      "implied_tgr_from_exit": 0.04845673531909328,
+      "total_ev_exit_b": 3487.9221244770974,
+      "equity_pre_gov_exit_b": 3510.9051244770976,
+      "per_share_pre_gov_exit": 258.5147378515326,
+      "equity_post_gov_exit_b": 3159.8146120293877,
+      "per_share_post_gov_exit": 232.6632640663793,
+      "upside_post_gov_exit_pct": 49.9602088729483,
+      "per_share_near_term_fd_post_gov_gordon": 187.3249667383324,
+      "per_share_extreme_fd_post_gov_gordon": 171.30483699170003,
+      "schedule": [
+        {
+          "year": 2027,
+          "launch_rev_b": 8.0,
+          "starlink_rev_b": 29.0,
+          "starshield_rev_b": 7.2,
+          "si_compute_rev_b": 145.0,
+          "si_sw_rev_b": 14.0,
+          "x_rev_b": 2.4,
+          "total_rev_b": 205.6,
+          "ebit_b": 54.39,
+          "ebit_margin_pct": 26.46,
+          "da_b": 43.87,
+          "ebitda_b": 98.27,
+          "ebitda_margin_pct": 47.79,
+          "nopat_b": 42.97,
+          "capex_b": 165.5,
+          "delta_nwc_b": -6.26,
+          "fcff_b": -72.39,
+          "fcf_margin_pct": -35.21,
+          "pv_fcff_b": -69.28
+        },
+        {
+          "year": 2028,
+          "launch_rev_b": 11.0,
+          "starlink_rev_b": 44.0,
+          "starshield_rev_b": 10.8,
+          "si_compute_rev_b": 235.0,
+          "si_sw_rev_b": 23.0,
+          "x_rev_b": 2.8,
+          "total_rev_b": 326.6,
+          "ebit_b": 97.59,
+          "ebit_margin_pct": 29.88,
+          "da_b": 63.65,
+          "ebitda_b": 161.24,
+          "ebitda_margin_pct": 49.37,
+          "nopat_b": 77.1,
+          "capex_b": 162.0,
+          "delta_nwc_b": -3.63,
+          "fcff_b": -17.62,
+          "fcf_margin_pct": -5.4,
+          "pv_fcff_b": -15.44
+        },
+        {
+          "year": 2029,
+          "launch_rev_b": 14.2,
+          "starlink_rev_b": 62.0,
+          "starshield_rev_b": 15.0,
+          "si_compute_rev_b": 300.0,
+          "si_sw_rev_b": 34.0,
+          "x_rev_b": 3.2,
+          "total_rev_b": 428.4,
+          "ebit_b": 143.27,
+          "ebit_margin_pct": 33.44,
+          "da_b": 74.73,
+          "ebitda_b": 218.0,
+          "ebitda_margin_pct": 50.89,
+          "nopat_b": 113.18,
+          "capex_b": 138.0,
+          "delta_nwc_b": -2.04,
+          "fcff_b": 51.95,
+          "fcf_margin_pct": 12.13,
+          "pv_fcff_b": 41.7
+        },
+        {
+          "year": 2030,
+          "launch_rev_b": 17.5,
+          "starlink_rev_b": 82.0,
+          "starshield_rev_b": 19.5,
+          "si_compute_rev_b": 350.0,
+          "si_sw_rev_b": 46.0,
+          "x_rev_b": 3.6,
+          "total_rev_b": 518.6,
+          "ebit_b": 182.79,
+          "ebit_margin_pct": 35.25,
+          "da_b": 84.67,
+          "ebitda_b": 267.45,
+          "ebitda_margin_pct": 51.57,
+          "nopat_b": 144.4,
+          "capex_b": 122.0,
+          "delta_nwc_b": -0.9,
+          "fcff_b": 107.97,
+          "fcf_margin_pct": 20.82,
+          "pv_fcff_b": 79.38
+        },
+        {
+          "year": 2031,
+          "launch_rev_b": 20.5,
+          "starlink_rev_b": 102.0,
+          "starshield_rev_b": 24.5,
+          "si_compute_rev_b": 385.0,
+          "si_sw_rev_b": 58.0,
+          "x_rev_b": 4.0,
+          "total_rev_b": 594.0,
+          "ebit_b": 218.97,
+          "ebit_margin_pct": 36.86,
+          "da_b": 90.49,
+          "ebitda_b": 309.46,
+          "ebitda_margin_pct": 52.1,
+          "nopat_b": 172.99,
+          "capex_b": 114.0,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 149.47,
+          "fcf_margin_pct": 25.16,
+          "pv_fcff_b": 100.64
+        },
+        {
+          "year": 2032,
+          "launch_rev_b": 23.0,
+          "starlink_rev_b": 121.0,
+          "starshield_rev_b": 29.5,
+          "si_compute_rev_b": 412.0,
+          "si_sw_rev_b": 70.0,
+          "x_rev_b": 4.4,
+          "total_rev_b": 659.9,
+          "ebit_b": 247.24,
+          "ebit_margin_pct": 37.47,
+          "da_b": 94.94,
+          "ebitda_b": 342.19,
+          "ebitda_margin_pct": 51.85,
+          "nopat_b": 195.32,
+          "capex_b": 111.5,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 178.77,
+          "fcf_margin_pct": 27.09,
+          "pv_fcff_b": 110.24
+        },
+        {
+          "year": 2033,
+          "launch_rev_b": 25.5,
+          "starlink_rev_b": 138.0,
+          "starshield_rev_b": 34.5,
+          "si_compute_rev_b": 434.0,
+          "si_sw_rev_b": 81.0,
+          "x_rev_b": 4.7,
+          "total_rev_b": 717.7,
+          "ebit_b": 266.38,
+          "ebit_margin_pct": 37.12,
+          "da_b": 100.72,
+          "ebitda_b": 367.1,
+          "ebitda_margin_pct": 51.15,
+          "nopat_b": 210.44,
+          "capex_b": 111.0,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 200.16,
+          "fcf_margin_pct": 27.89,
+          "pv_fcff_b": 113.04
+        },
+        {
+          "year": 2034,
+          "launch_rev_b": 27.8,
+          "starlink_rev_b": 153.0,
+          "starshield_rev_b": 39.0,
+          "si_compute_rev_b": 452.0,
+          "si_sw_rev_b": 91.0,
+          "x_rev_b": 5.0,
+          "total_rev_b": 767.8,
+          "ebit_b": 287.9,
+          "ebit_margin_pct": 37.5,
+          "da_b": 101.7,
+          "ebitda_b": 389.6,
+          "ebitda_margin_pct": 50.74,
+          "nopat_b": 227.44,
+          "capex_b": 111.5,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 217.64,
+          "fcf_margin_pct": 28.35,
+          "pv_fcff_b": 112.57
+        },
+        {
+          "year": 2035,
+          "launch_rev_b": 30.0,
+          "starlink_rev_b": 166.0,
+          "starshield_rev_b": 43.0,
+          "si_compute_rev_b": 468.0,
+          "si_sw_rev_b": 100.0,
+          "x_rev_b": 5.3,
+          "total_rev_b": 812.3,
+          "ebit_b": 299.75,
+          "ebit_margin_pct": 36.9,
+          "da_b": 107.2,
+          "ebitda_b": 406.96,
+          "ebitda_margin_pct": 50.1,
+          "nopat_b": 236.8,
+          "capex_b": 112.5,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 231.51,
+          "fcf_margin_pct": 28.5,
+          "pv_fcff_b": 109.67
+        },
+        {
+          "year": 2036,
+          "launch_rev_b": 32.0,
+          "starlink_rev_b": 178.0,
+          "starshield_rev_b": 46.5,
+          "si_compute_rev_b": 482.0,
+          "si_sw_rev_b": 108.0,
+          "x_rev_b": 5.5,
+          "total_rev_b": 852.0,
+          "ebit_b": 315.88,
+          "ebit_margin_pct": 37.08,
+          "da_b": 112.09,
+          "ebitda_b": 427.98,
+          "ebitda_margin_pct": 50.23,
+          "nopat_b": 249.55,
+          "capex_b": 113.5,
+          "delta_nwc_b": 0.0,
+          "fcff_b": 248.14,
+          "fcf_margin_pct": 29.12,
+          "pv_fcff_b": 107.66
+        }
+      ]
+    }
+  },
+  "governance_discount_sensitivity": [
+    {
+      "gov_discount_pct": 0.0,
+      "dcf_base_eq_b": 893.09,
+      "dcf_base_per_share": 65.76,
+      "dcf_vs_spot_pct": -57.62,
+      "sotp_base_eq_b": 1751.39,
+      "sotp_base_per_share": 128.96,
+      "sotp_vs_spot_pct": -16.88
+    },
+    {
+      "gov_discount_pct": 10.0,
+      "dcf_base_eq_b": 803.78,
+      "dcf_base_per_share": 59.18,
+      "dcf_vs_spot_pct": -61.85,
+      "sotp_base_eq_b": 1576.25,
+      "sotp_base_per_share": 116.06,
+      "sotp_vs_spot_pct": -25.19
+    },
+    {
+      "gov_discount_pct": 15.0,
+      "dcf_base_eq_b": 759.12,
+      "dcf_base_per_share": 55.9,
+      "dcf_vs_spot_pct": -63.97,
+      "sotp_base_eq_b": 1488.68,
+      "sotp_base_per_share": 109.61,
+      "sotp_vs_spot_pct": -29.35
+    },
+    {
+      "gov_discount_pct": 20.0,
+      "dcf_base_eq_b": 714.47,
+      "dcf_base_per_share": 52.61,
+      "dcf_vs_spot_pct": -66.09,
+      "sotp_base_eq_b": 1401.11,
+      "sotp_base_per_share": 103.17,
+      "sotp_vs_spot_pct": -33.51
+    },
+    {
+      "gov_discount_pct": 25.0,
+      "dcf_base_eq_b": 669.81,
+      "dcf_base_per_share": 49.32,
+      "dcf_vs_spot_pct": -68.21,
+      "sotp_base_eq_b": 1313.54,
+      "sotp_base_per_share": 96.72,
+      "sotp_vs_spot_pct": -37.66
+    }
+  ],
+  "pro_forma_bridge_sensitivity": [
+    {
+      "basis": "Reported Q3 2026 BS (Static SOTP Primary)",
+      "net_cash_adj_b": 0.0,
+      "shares_b": 13.5811,
+      "post_gov_eq_b": 1488.68,
+      "per_share": 109.61,
+      "note": "Cash+ST $89.86B - Debt/Leases $38.84B = +$51.01B; 13.581B sh"
+    },
+    {
+      "basis": "+ Q4 2026E FCF Roll-Forward (YE2026 Net Cash +$22.98B)",
+      "net_cash_adj_b": -28.028,
+      "shares_b": 13.5811,
+      "post_gov_eq_b": 1464.86,
+      "per_share": 107.86,
+      "note": "FY26E FCF -$63.00B minus 9M26 actual -$34.972B = -$28.028B (already in DCF!)"
+    },
+    {
+      "basis": "+ Near-Term Dilution (EchoStar + Cursor S-8 + Trump Accts)",
+      "net_cash_adj_b": -28.028,
+      "shares_b": 13.9232,
+      "post_gov_eq_b": 1464.86,
+      "per_share": 105.21,
+      "note": "+261.8M EchoStar + 71.1M Cursor S-8 + 9.2M Trump Accts (+2.5% sh)"
+    },
+    {
+      "basis": "+ Spectrum Cash Commitments (EchoStar $9.3B + Grain ~$8.0B)",
+      "net_cash_adj_b": -45.33,
+      "shares_b": 13.9232,
+      "post_gov_eq_b": 1450.15,
+      "per_share": 104.15,
+      "note": "Assumes spectrum licenses yield NPV >= cost; stress check only"
+    },
+    {
+      "basis": "Stress: Deduct Apollo $43.6B Principal + $7.7B Prepay (No Asset Credit)",
+      "net_cash_adj_b": -79.33,
+      "shares_b": 13.9232,
+      "post_gov_eq_b": 1413.56,
+      "per_share": 101.53,
+      "note": "Conservative floor; GPUs already in DCF CapEx / SOTP asset base"
+    },
+    {
+      "basis": "Memo: Pool Cap incl. 2024 EIP/ESPP Reserved (0.3249B sh)",
+      "net_cash_adj_b": -28.028,
+      "shares_b": 14.2481,
+      "post_gov_eq_b": 1464.86,
+      "per_share": 102.81,
+      "note": "Ungranted pool per 2026-06-15 8-K; NOT in primary DCF to avoid double-counting SBC"
+    },
+    {
+      "basis": "Extreme Dilution incl. Musk 1.302B Perf Shares (ex-ungranted pool)",
+      "net_cash_adj_b": -28.028,
+      "shares_b": 15.2252,
+      "post_gov_eq_b": 1464.86,
+      "per_share": 96.21,
+      "note": "Only vests at extreme Mars/100 TW & $0.5T-$7.5T mkt cap hurdles"
+    },
+    {
+      "basis": "Memo: Max Pool + Musk Contingent (15.550B sh)",
+      "net_cash_adj_b": -28.028,
+      "shares_b": 15.5501,
+      "post_gov_eq_b": 1464.86,
+      "per_share": 94.2,
+      "note": "Theoretical ceiling; memo only (do not double-count with SBC expense)"
+    }
+  ],
+  "trading_comps": {
+    "aerospace_defense": [
+      {
+        "ticker": "LMT",
+        "name": "Lockheed Martin",
+        "ev_ebitda_ttm": 14.48,
+        "ev_sales_ttm": 2.01,
+        "ev_sales_fwd": null,
+        "note": "Finviz/SA Dec 2026 (SA EV/EBITDA 16.12x)"
+      },
+      {
+        "ticker": "NOC",
+        "name": "Northrop Grumman",
+        "ev_ebitda_ttm": 15.49,
+        "ev_sales_ttm": 2.19,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 23, 2026"
+      },
+      {
+        "ticker": "RTX",
+        "name": "RTX Corp",
+        "ev_ebitda_ttm": 20.96,
+        "ev_sales_ttm": 3.3,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (SA EV/EBITDA 18.57x)"
+      },
+      {
+        "ticker": "LHX",
+        "name": "L3Harris Tech",
+        "ev_ebitda_ttm": 15.51,
+        "ev_sales_ttm": 2.58,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026"
+      },
+      {
+        "ticker": "RKLB",
+        "name": "Rocket Lab (pf IRDM)",
+        "ev_ebitda_ttm": null,
+        "ev_sales_ttm": 38.08,
+        "ev_sales_fwd": 13.44,
+        "note": "Finviz / SA Dec 19, 2026 (FY27E pf Iridium)"
+      }
+    ],
+    "satellite_telecom": [
+      {
+        "ticker": "TMUS",
+        "name": "T-Mobile US",
+        "ev_ebitda_ttm": 8.45,
+        "ev_sales_ttm": 3.15,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (SA 8.38x)"
+      },
+      {
+        "ticker": "VZ",
+        "name": "Verizon",
+        "ev_ebitda_ttm": 7.54,
+        "ev_sales_ttm": 2.86,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (SA 7.74x)"
+      },
+      {
+        "ticker": "T",
+        "name": "AT&T",
+        "ev_ebitda_ttm": 7.28,
+        "ev_sales_ttm": null,
+        "ev_sales_fwd": null,
+        "note": "StockAnalysis Dec 2026"
+      },
+      {
+        "ticker": "VSAT",
+        "name": "Viasat",
+        "ev_ebitda_ttm": 9.69,
+        "ev_sales_ttm": 2.95,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (SA 10.33x)"
+      },
+      {
+        "ticker": "ETL.PA",
+        "name": "Eutelsat (OneWeb)",
+        "ev_ebitda_ttm": 5.68,
+        "ev_sales_ttm": 2.9,
+        "ev_sales_fwd": null,
+        "note": "Derived EV EUR 3.59B / FY26 Adj EBITDA EUR 632.4M, Rev EUR 1.24B"
+      },
+      {
+        "ticker": "ASTS",
+        "name": "AST SpaceMobile",
+        "ev_ebitda_ttm": null,
+        "ev_sales_ttm": 71.48,
+        "ev_sales_fwd": 24.64,
+        "note": "GuruFocus TTM P/S Dec 21, 2026; SA FY27E range 8.67x-53.57x"
+      }
+    ],
+    "ai_cloud_software": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "ev_ebitda_ttm": 13.75,
+        "ev_sales_ttm": 9.24,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (Mkt Cap $3.41T, EV $3.37T)"
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "ev_ebitda_ttm": 17.22,
+        "ev_sales_ttm": 10.2,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 24, 2026 (Mkt Cap $3.47T, EV $3.53T)"
+      },
+      {
+        "ticker": "GOOGL",
+        "name": "Alphabet",
+        "ev_ebitda_ttm": 18.6,
+        "ev_sales_ttm": 7.34,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026 (Mkt Cap $3.60T, EV $3.49T)"
+      },
+      {
+        "ticker": "AMZN",
+        "name": "Amazon",
+        "ev_ebitda_ttm": 16.93,
+        "ev_sales_ttm": 3.94,
+        "ev_sales_fwd": null,
+        "note": "Finviz Dec 2026"
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "ev_ebitda_ttm": 13.14,
+        "ev_sales_ttm": 6.85,
+        "ev_sales_fwd": 8.28,
+        "note": "Finviz / SA Dec 16, 2026 (8.28x is Fwd EV/EBITDA)"
+      },
+      {
+        "ticker": "CRWV",
+        "name": "CoreWeave",
+        "ev_ebitda_ttm": 17.35,
+        "ev_sales_ttm": 9.38,
+        "ev_sales_fwd": null,
+        "note": "GuruFocus/Finviz Dec 2026 (Mkt Cap ~$30B, high debt)"
+      },
+      {
+        "ticker": "ANT",
+        "name": "Anthropic",
+        "ev_ebitda_ttm": null,
+        "ev_sales_ttm": 42.1,
+        "ev_sales_fwd": null,
+        "note": "Multiples.vc Dec 2026 ($2.1T-$2.15T Cap, $54B LTM rev)"
+      }
+    ]
+  },
+  "precedent_benchmarks": [
+    {
+      "event": "2025-12 Final Private Tender",
+      "date": "2025-12-13",
+      "per_share": 84.2,
+      "valuation_b": 800.0,
+      "basis": "Pre-split $421 / 5 (pre-xAI merger)"
+    },
+    {
+      "event": "2026-02 xAI All-Stock Merger",
+      "date": "2026-02-02",
+      "per_share": null,
+      "valuation_b": 1250.0,
+      "basis": "SpaceX $1.0T + xAI $250B (~78x FY25 AI rev)"
+    },
+    {
+      "event": "2026-06 Nasdaq IPO (SPCX)",
+      "date": "2026-06-12",
+      "per_share": 135.0,
+      "valuation_b": 1770.0,
+      "basis": "Gross $86.25B / Net $85.68B (638.9M sh)"
+    },
+    {
+      "event": "2026-06 Post-IPO ATH (Intraday)",
+      "date": "2026-06-16",
+      "per_share": 225.64,
+      "valuation_b": 2974.0,
+      "basis": "~13.18B sh pre-Cursor"
+    },
+    {
+      "event": "2026-08 Post-IPO ATL (Intraday)",
+      "date": "2026-08-03",
+      "per_share": 104.83,
+      "valuation_b": 1382.0,
+      "basis": "Post-IPO lockup & launch volatility"
+    },
+    {
+      "event": "2026-08 Cursor (Anysphere) Acq.",
+      "date": "2026-08-14",
+      "per_share": null,
+      "valuation_b": 60.0,
+      "basis": "Nominal $60B / GAAP $42.5B (~15x Jun ARR $4B)"
+    },
+    {
+      "event": "2026-12-24 Current Close Anchor",
+      "date": "2026-12-24",
+      "per_share": 155.15,
+      "valuation_b": 2107.1,
+      "basis": "13.581B Class A+B sh; EV $2.056T"
+    }
+  ],
+  "sell_side_targets": {
+    "items": [
+      {
+        "firm": "BNP Paribas",
+        "rating": "Underperform",
+        "pt": 100.0
+      },
+      {
+        "firm": "TD Cowen",
+        "rating": "Buy",
+        "pt": 224.0
+      },
+      {
+        "firm": "Stifel",
+        "rating": "Buy",
+        "pt": 225.0
+      },
+      {
+        "firm": "UBS",
+        "rating": "Buy",
+        "pt": 230.0
+      },
+      {
+        "firm": "Wells Fargo",
+        "rating": "Overweight",
+        "pt": 240.0
+      },
+      {
+        "firm": "Goldman Sachs",
+        "rating": "Buy",
+        "pt": 245.0
+      },
+      {
+        "firm": "Citi",
+        "rating": "Buy",
+        "pt": 280.0
+      },
+      {
+        "firm": "Barclays",
+        "rating": "Overweight",
+        "pt": 300.0
+      },
+      {
+        "firm": "Morgan Stanley",
+        "rating": "Overweight",
+        "pt": 300.0
+      },
+      {
+        "firm": "Cantor Fitzgerald",
+        "rating": "Overweight",
+        "pt": 345.0
+      },
+      {
+        "firm": "J.P. Morgan",
+        "rating": "Overweight",
+        "pt": 500.0
+      },
+      {
+        "firm": "Raymond James",
+        "rating": "Strong Buy",
+        "pt": 800.0
+      }
+    ],
+    "min": 100.0,
+    "max": 800.0,
+    "median": 262.5,
+    "sample_mean": 315.75,
+    "consensus_external_means": {
+      "tipranks_33": 266.07,
+      "stockanalysis_43": 254.1,
+      "tikr": 251.0,
+      "marketbeat": 246.77
+    }
+  },
+  "sensitivities": {
+    "wacc_vs_tgr": {
+      "wacc_labels": [
+        "8.85%",
+        "9.85%",
+        "10.85%",
+        "11.85%",
+        "12.85%"
+      ],
+      "wacc_values": [
+        0.0885,
+        0.0985,
+        0.1085,
+        0.1185,
+        0.1285
+      ],
+      "tgr_labels": [
+        "2.0%",
+        "2.5%",
+        "3.0%",
+        "3.5%",
+        "4.0%"
+      ],
+      "tgr_values": [
+        0.02,
+        0.025,
+        0.03,
+        0.035,
+        0.04
+      ],
+      "per_share_post_gov_15pct": [
+        [
+          70.5,
+          74.34,
+          78.83,
+          84.15,
+          90.58
+        ],
+        [
+          59.92,
+          62.58,
+          65.63,
+          69.16,
+          73.3
+        ],
+        [
+          51.82,
+          53.74,
+          55.9,
+          58.35,
+          61.16
+        ],
+        [
+          45.45,
+          46.87,
+          48.45,
+          50.21,
+          52.2
+        ],
+        [
+          40.32,
+          41.39,
+          42.57,
+          43.88,
+          45.34
+        ]
+      ]
+    },
+    "si_scale_vs_starlink_margin": {
+      "si_scale_labels": [
+        "0.6x",
+        "0.8x",
+        "1.0x",
+        "1.2x",
+        "1.4x"
+      ],
+      "si_scale_values": [
+        0.6,
+        0.8,
+        1.0,
+        1.2,
+        1.4
+      ],
+      "starlink_margin_shift_labels": [
+        "32% (~-10pp)",
+        "37% (~-5pp)",
+        "42% (~+0pp)",
+        "47% (~+5pp)",
+        "50% (~+8pp)"
+      ],
+      "starlink_margin_shifts": [
+        -0.1,
+        -0.05,
+        0.0,
+        0.05,
+        0.08
+      ],
+      "per_share_post_gov_15pct": [
+        [
+          34.59,
+          36.84,
+          39.08,
+          41.33,
+          42.68
+        ],
+        [
+          43.0,
+          45.24,
+          47.49,
+          49.74,
+          51.08
+        ],
+        [
+          51.4,
+          53.65,
+          55.9,
+          58.14,
+          59.49
+        ],
+        [
+          59.81,
+          62.05,
+          64.3,
+          66.55,
+          67.9
+        ],
+        [
+          68.21,
+          70.46,
+          72.71,
+          74.95,
+          76.3
+        ]
+      ]
+    },
+    "gov_discount_wacc_equivalence": {
+      "base_wacc_pct": 10.85,
+      "base_pre_gov_per_share": 65.76,
+      "base_post_15pct_gov_per_share": 55.9,
+      "equivalent_wacc_pct": 12.0,
+      "implied_wacc_bps_spread": 115.0
+    },
+    "reverse_dcf_at_spot": {
+      "spot_price": 155.15,
+      "implied_wacc_base_cf_0pct_gov": 6.71,
+      "implied_wacc_base_cf_15pct_gov": 6.2,
+      "implied_wacc_bull_cf_0pct_gov": 11.16,
+      "implied_wacc_bull_cf_10pct_gov": 10.45,
+      "implied_si_scale_base_wacc_0pct_gov": 2.81,
+      "implied_2036e_rev_base_wacc_0pct_gov_b": 1039.2,
+      "implied_si_scale_base_wacc_15pct_gov": 3.36,
+      "implied_2036e_rev_base_wacc_15pct_gov_b": 1212.9
+    },
+    "si_gpu_4yr_maint_stress": {
+      "note": "Memo stress: Base 2036E SI CapEx=$54.0B (blended power/shell 15-30yr + GPU 4-5yr). Pure cash-drag test holding EBIT flat.",
+      "base_si_capex_2036_b": 54.0,
+      "base_post_gov_15pct_per_share": 55.9,
+      "cases": [
+        {
+          "label": "Blended Shorter-Cycle ($75B/yr 2036E SI CapEx)",
+          "si_capex_2036_b": 75.0,
+          "delta_si_capex_2036_b": 21.0,
+          "fcff_2036_b": 93.3,
+          "delta_fcff_2036_b": -21.0,
+          "pre_gov_per_share": 56.5,
+          "post_gov_15pct_per_share": 48.03,
+          "delta_post_gov_per_share": -7.87,
+          "vs_spot_pct": -69.05
+        },
+        {
+          "label": "Red-Team 4-Yr Pure-GPU Extreme ($89B/yr 2036E SI CapEx)",
+          "si_capex_2036_b": 89.0,
+          "delta_si_capex_2036_b": 35.0,
+          "fcff_2036_b": 79.3,
+          "delta_fcff_2036_b": -35.0,
+          "pre_gov_per_share": 50.33,
+          "post_gov_15pct_per_share": 42.78,
+          "delta_post_gov_per_share": -13.12,
+          "vs_spot_pct": -72.43
+        }
+      ]
+    }
+  },
+  "monte_carlo": {
+    "n_draws": 10000,
+    "seed": 42,
+    "post_gov_per_share": {
+      "mean": 60.2,
+      "std": 17.71,
+      "median": 57.7,
+      "p5": 36.15,
+      "p10": 40.25,
+      "p25": 47.75,
+      "p50": 57.7,
+      "p75": 69.96,
+      "p90": 83.13,
+      "p95": 92.32,
+      "prob_above_current_price_pct": 0.06,
+      "prob_above_ipo_135_pct": 0.19,
+      "prob_above_200_pct": 0.01,
+      "prob_below_100_pct": 97.06
+    },
+    "pre_gov_per_share": {
+      "mean": 72.95,
+      "median": 70.16,
+      "p10": 49.01,
+      "p25": 58.12,
+      "p75": 84.71,
+      "p90": 99.72,
+      "prob_above_current_price_pct": 0.22
+    },
+    "assumptions": {
+      "wacc": "Normal(10.85%, 1.15%) clipped [8.2%, 14.5%]",
+      "terminal_growth": "Normal(3.0%, 0.55%) clipped [1.5%, 4.2%]",
+      "si_revenue_scale": "Lognormal(mu=-0.03, sigma=0.25) clipped [0.45x, 1.85x]",
+      "starlink_ebit_margin_shift": "Normal(0, 4.5pp) clipped [-12pp, +9pp]",
+      "si_ebit_margin_shift": "Normal(0, 4.5pp) clipped [-12pp, +10pp]",
+      "optionality_ev_b": "Triangular($0B, $65B, $360B)",
+      "governance_discount": "Uniform(10%, 25%)"
+    }
+  }
+}
