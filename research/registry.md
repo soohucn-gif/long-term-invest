@@ -48,7 +48,7 @@
 - 确认所有参与部门使用**同一报告基准日（As-Of Date）**，确保时效性一致（避免不同报告引用不同月份的股价或估值锚）。
 - 检查 Python 量化环境可用性：
   ```bash
-  /home/antigravity/.venv/bin/python -c "import pandas, numpy, yfinance, matplotlib, pytest; print('ENV OK')"
+  uv run python -c "import pandas, numpy, yfinance, matplotlib, pytest; print('ENV OK')"
   ```
 
 ### Step 4：启动 Stage 1 并行尽调（7 份基础报告）
@@ -68,8 +68,8 @@
   - Dept 09 独立撰写 `09_red_team_premortem.md`（Steelman 做空论证 + 事前验尸）。
   - Dept 10 独立执行全量事实核查、跨文档数字对账与代码验证，运行：
     ```bash
-    /home/antigravity/.venv/bin/python research/companies/<slug>/model/valuation.py
-    /home/antigravity/.venv/bin/pytest research/companies/<slug>/model/test_valuation.py -v
+    uv run python research/companies/<slug>/model/valuation.py
+    uv run pytest research/companies/<slug>/model/test_valuation.py -v
     ```
     产出 `10_verification_audit.md` 并给出 `PASS` / `PASS WITH NOTES` / `FAIL` 结论。
 - 将注册表状态更新为 `审计中 (In Audit)`；若审计结论为 `FAIL`，退回对应部门完成 P0 错误闭环后方可推进。

@@ -67,28 +67,31 @@ long-term-invest/
 
 ## Python 量化环境说明
 
-本仓库默认使用预配置虚拟环境运行量化估值、敏感性模拟、绘图与单元测试：
+本仓库使用 `uv` + `pyproject.toml` / `uv.lock`（并配合 `.agents/environment.json` 自动初始化）管理仓库级虚拟环境，运行量化估值、敏感性模拟、绘图与单元测试：
 
-- **解释器路径**：`/home/antigravity/.venv/bin/python`（Python 3.12.16）
-- **已验证核心依赖**：
-  - `pandas` 3.1.2
-  - `numpy` 2.5.5
-  - `yfinance` 1.9.0
-  - `matplotlib` 3.11.2
-  - `pytest` 9.2.0
+- **解释器路径**：`.venv/bin/python`（Python 3.12.16，执行 `uv sync` 自动创建并同步）
+- **核心依赖**（锁定于 `uv.lock`）：
+  - `pandas`
+  - `numpy`
+  - `yfinance`
+  - `matplotlib`
+  - `pytest`（dev dependency group）
 - **图表规范**：所有绘图脚本须使用 `matplotlib.use("Agg")` 无头后端，且图内标题、坐标轴、图例与脚注统一采用英文，避免 Linux 无头环境下中文字体缺失导致乱码。
 
 ### 常用运行与验证命令
 
 ```bash
+# 0. 安装/同步仓库级虚拟环境（新克隆环境首次运行，或通过 .agents/environment.json 自动完成）
+uv sync
+
 # 1. 验证量化环境依赖
-/home/antigravity/.venv/bin/python -c "import pandas, numpy, yfinance, matplotlib, pytest; print('ENV OK')"
+uv run python -c "import pandas, numpy, yfinance, matplotlib, pytest; print('ENV OK')"
 
 # 2. 运行指定标的估值模型并生成 outputs/（将 <slug> 替换为目标目录名，如 spacex）
-/home/antigravity/.venv/bin/python research/companies/<slug>/model/valuation.py
+uv run python research/companies/<slug>/model/valuation.py
 
 # 3. 执行量化模型自动化审计测试
-/home/antigravity/.venv/bin/pytest research/companies/<slug>/model/test_valuation.py -v
+uv run pytest research/companies/<slug>/model/test_valuation.py -v
 ```
 
 ---

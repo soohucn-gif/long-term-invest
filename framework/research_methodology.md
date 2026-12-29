@@ -226,7 +226,7 @@ flowchart TD
 
 ### 8.1 Python 运行环境与模型规范
 
-- **统一解释器**：`/home/antigravity/.venv/bin/python`（预装 `pandas`、`numpy`、`yfinance`、`matplotlib`、`pytest`）。
+- **统一解释器**：仓库级 `.venv/bin/python`（通过 `uv sync` 基于 `pyproject.toml` / `uv.lock` 创建，亦可直接调用 `uv run python` / `uv run pytest`；预装 `pandas`、`numpy`、`yfinance`、`matplotlib`、`pytest`）。
 - **代码架构**：
   - `model/valuation.py`：参数字典/数据类集中管理、无魔法数字（禁止在报告中出现脚本未生成的计算值）；覆盖主估值法与交叉验证法（如 SOTP + DCF + 可比倍数）、`Bear / Base / Bull` 三情景及双变量敏感性矩阵；输出结构化 `model/outputs/valuation_summary.json` 与 CSV 文件。
   - `model/test_valuation.py`：使用 `pytest` 覆盖：① 财务恒等式（如分部之和等于合并、EV = Equity + Debt − Cash）；② 参数边界与无 `NaN / Inf`；③ 情景单调性（`Bear ≤ Base ≤ Bull`）；④ WACC 与终值增长率合理性（`WACC > g`）；⑤ 敏感性网格完整性与输出文件可生成性。
