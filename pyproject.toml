@@ -1,0 +1,20 @@
+[project]
+name = "long-term-invest"
+version = "0.1.0"
+description = "Long-term institutional investment research & quantitative valuation workspace"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "yfinance",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.uv]
+package = false
